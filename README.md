@@ -55,10 +55,10 @@ Whether you're preparing for your first technical interview or strengthening you
 
 <br/><br/>
 
-<img width="1836" height="1042" alt="Screenshot 2026-12-11 185459" src="https://github.com/user-attachments/assets/2de0a547-23e7-4c11-a9c5-8029a6edd706" />
+
 <img width="1855" height="1051" alt="Screenshot 2026-12-11 185532" src="https://github.com/user-attachments/assets/181fc49c-aea8-4d45-8a79-2c59623855ab" />
 
-![Uploading Screenshot 2026-12-11 185532.png…]()
+
 
 
 </div>
