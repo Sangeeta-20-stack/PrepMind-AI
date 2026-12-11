@@ -23,7 +23,7 @@ The platform uses Google's Gemini API to generate relevant interview answers, wh
 
 ## 🌐 Live Demo
 
-[Try PrepMind AI](YOUR_DEPLOYED_LINK)
+[Try PrepMind AI](prepmind-ai-3.onrender.com)
 
 ## 📸 Screenshots
 
