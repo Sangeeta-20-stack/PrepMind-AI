@@ -43,6 +43,36 @@ Whether you're preparing for your first technical interview or strengthening you
 | Authentication | JSON Web Tokens (JWT) |
 | Deployment | Render |
 
+## 📁 Project Structure
+
+```text
+PrepMind-AI/
+│
+├── frontend/                 # React frontend
+│   ├── public/               # Static assets
+│   ├── src/
+│   │   ├── assets/           # Images and other assets
+│   │   ├── components/       # Reusable UI components
+│   │   ├── pages/            # Application pages
+│   │   ├── App.jsx           # Main application component
+│   │   └── main.jsx          # Frontend entry point
+│   └── package.json
+│
+├── backend/                  # Node.js and Express backend
+│   ├── config/               # Database configuration
+│   ├── controllers/          # Request handling logic
+│   ├── models/               # MongoDB schemas
+│   ├── routes/               # API routes
+│   ├── middleware/           # Authentication middleware
+│   ├── .env                  # Environment variables
+│   ├── server.js             # Backend entry point
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
+
+
 ## 📸 Screenshots
 
 <div align="center">
